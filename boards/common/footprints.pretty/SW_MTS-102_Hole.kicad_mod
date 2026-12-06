@@ -1,0 +1,111 @@
+(footprint "SW_MTS-102_Hole"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MTS-102 1/4-inch bushing NPTH only. Body 13x8 mm on F.Cu; nut from lico. Board-only; place independently from SW16 pads.")
+	(tags "MTS-102 bushing NPTH")
+	(property "Reference" "H3"
+		(at 7.6 3.1 90)
+		(layer "F.SilkS")
+		(uuid "6e038d85-ea48-4216-a87b-0512d7709795")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_MTS-102_Hole"
+		(at 0 4.75 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f21ae47f-2265-4500-aa2b-cb7c603b1977")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0b67b109-74d7-4aec-8443-d790ef19bf43")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86e49de2-d895-47a4-97a2-a14a0dc1e4f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -6.5 -4)
+		(end 6.5 4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a592bb98-7f6e-467e-86ea-ab2416305346")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.SilkS")
+		(uuid "538eadb7-f851-4705-8a9d-df7f8351d4b8")
+	)
+	(fp_rect
+		(start -7 -4.5)
+		(end 7 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "302d3fd6-f840-405f-bebc-9450cab2b21d")
+	)
+	(fp_rect
+		(start -6.5 -4)
+		(end 6.5 4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "129a6c94-c1ca-44ec-a76b-dce5c289f044")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 6.5 6.5)
+		(drill 6.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b57ebaf5-a71e-4bdc-8661-a346662fa469")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SW_MTS-102.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
+)

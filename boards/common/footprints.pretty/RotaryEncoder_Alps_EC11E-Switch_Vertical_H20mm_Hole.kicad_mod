@@ -1,0 +1,226 @@
+(footprint "RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_Hole"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Alps EC11E vertical shaft with switch, 20 mm. Project 3D model: ${KIPRJMOD}/3dmodels/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step")
+	(property "Reference" "SW15"
+		(at 7.55 -5.7 0)
+		(layer "F.SilkS")
+		(uuid "625a47c2-8a9e-4209-9b22-df9f05cf1502")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "EC11"
+		(at 7.25 10.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "814b2dcc-a5f2-495f-be2f-23ffef520dc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a998b966-4388-4da8-86e5-114e8438873d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "ALPS EC11 rotary encoder with push switch: menu scroll plus deep-sleep wake. Metal shaft needs the RC ESD network."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ed05399-8a9c-4057-a018-5c7c4f11ec31")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Wiring" "A to R33.1 (/ENC_A). B to R34.1 (/ENC_B). C to GND. S1 to R35.1 (/ENC_SW). S2 to GND. MCU sides: R33.2 to U1.7 GPIO1 and C18; R34.2 to U1.8 GPIO2 and C19; R35.2 to U1.6 GPIO0 (wake) and C20. On this sheet A/B are currently jumpered to R33.2/R34.2 — electrically the series resistor still works, but follow pin1=encoder pin2=MCU when you label."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "011d72cc-8a3c-4032-898a-0e967b8cf02b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part #" "C470754"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b8f99da-a853-4592-8e07-9ce60e78c1fb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "RotaryEncoder*Switch*")
+	(sheetname "/")
+	(sheetfile "longfred-v1a.kicad_sch")
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.3 -1.6)
+		(end 0.3 -1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70db29c9-eebb-4467-bb93-e5c66b3ae790")
+	)
+	(fp_line
+		(start 0 -1.3)
+		(end -0.3 -1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4bf81c19-a034-4ac6-ad34-ddd628fe7373")
+	)
+	(fp_line
+		(start 0.3 -1.6)
+		(end 0 -1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "acdd412a-7fec-4643-af22-da85746f8c12")
+	)
+	(fp_line
+		(start -1.5 -4.6)
+		(end -1.5 9.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ff2ac866-6026-4b73-8e22-8d4689e5263d")
+	)
+	(fp_line
+		(start -1.5 -4.6)
+		(end 16 -4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b1835b0-e51e-417b-8fb4-ec719ce42e66")
+	)
+	(fp_line
+		(start 16 9.6)
+		(end -1.5 9.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6c87f9df-3f95-4074-917b-49b5d69865a1")
+	)
+	(fp_line
+		(start 16 9.6)
+		(end 16 -4.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "329da384-5ca0-4576-94a0-6df387483400")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.85 11.15)
+		(size 2.75 2.75)
+		(drill 2.75)
+		(layers "*.Cu" "*.Mask")
+		(uuid "afa342ff-23b2-44eb-a514-3a84659a1091")
+	)
+	(pad "" np_thru_hole circle
+		(at 7.5 2.8 270)
+		(size 8 8)
+		(drill 8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "13192839-206a-4c1d-a586-da93bbfa686c")
+	)
+	(pad "" np_thru_hole circle
+		(at 18.85 11.15)
+		(size 2.75 2.75)
+		(drill 2.75)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ca2208f4-9e1c-4d9a-b578-8509d87e0e85")
+	)
+	(pad "A" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f5678ad8-e141-44b4-b23f-3d34900927a0")
+	)
+	(pad "B" thru_hole circle
+		(at 0 5)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f829d0bb-0fb5-424a-be1b-656ab92cb3be")
+	)
+	(pad "C" thru_hole circle
+		(at 0 2.5)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "79ab75ef-bd75-435d-94e1-b96e6b7a24ff")
+	)
+	(pad "S1" thru_hole circle
+		(at 15.05 5)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "61c401ac-fdba-4589-8c8b-c28225d8804a")
+	)
+	(pad "S2" thru_hole circle
+		(at 15.05 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8a1450bf-757c-4495-91f8-9007c862f58d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
+		(offset
+			(xyz 1.5 3 -6.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

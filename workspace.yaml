@@ -1,0 +1,11 @@
+# Repositories pulled into this workspace by .scripts/sync.
+# rev: HEAD = remote default branch; otherwise a branch, tag or commit.
+repositories:
+    v1a:
+        path: boards/longfred-v1a
+        repo: https://github.com/dcc-bigfred/longfred-v1a
+        rev: HEAD
+    v1b:
+        path: boards/longfred-v1b
+        repo: git@github.com:dcc-bigfred/longfred-v1b.git  # private: SSH
+        rev: HEAD

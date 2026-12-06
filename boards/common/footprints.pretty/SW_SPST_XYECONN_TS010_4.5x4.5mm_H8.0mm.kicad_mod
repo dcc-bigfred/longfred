@@ -1,0 +1,135 @@
+(footprint "SW_SPST_XYECONN_TS010_4.5x4.5mm_H8.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "XYECONN TS010-TBW1EH8.0 (LCSC C22392222), 4.5x4.5 mm gull-wing tact, 8.0 mm height, 1.8 N, black cap. Land from XYECONN drawing TS010-TBW1EHX: outer span 7.20 x 4.10 mm, inner opening 4.50 x 1.90 mm, pad 1.35 x 1.10 mm, centers 5.85 mm (X) by 3.00 mm (Y). Drawing pins 1 and 2 are pad 1; pins 3 and 4 are pad 2.")
+	(tags "TS010 TS010-TBW1EH8.0 C22392222 tact SPST 4.5x4.5 gull wing")
+	(property "Reference" "REF**"
+		(at 0 -3.3 0)
+		(layer "F.SilkS")
+		(uuid "2799d740-03a1-4230-8f9e-58cbef5a09b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_SPST_XYECONN_TS010_4.5x4.5mm_H8.0mm"
+		(at 0 3.3 0)
+		(layer "F.Fab")
+		(uuid "f78f480c-ccda-4568-acce-ee2e2a9806e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea2f9c5e-8d73-4e88-bd14-7e6e77430db6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "50da6cbe-3a6b-494d-a757-0a8dc834315f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_rect
+		(start -2.1 -2.1)
+		(end 2.1 2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "dbc6094f-3ba1-4031-9959-5b4e486b6c17")
+	)
+	(fp_circle
+		(center -1.85 1.85)
+		(end -1.65 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ebe9ae1c-fa5a-40be-9250-f3004cede324")
+	)
+	(fp_rect
+		(start -3.85 -2.3)
+		(end 3.85 2.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d9dd83d8-be5e-45b8-86f4-5458e9bd26ef")
+	)
+	(fp_poly
+		(pts
+			(xy -2.25 1.25) (xy -1.25 2.25) (xy 2.25 2.25) (xy 2.25 -2.25) (xy -2.25 -2.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b865ccf0-46e8-4a3d-8f77-b51d6b5bc5a7")
+	)
+	(pad "1" smd rect
+		(at -2.925 1.5)
+		(size 1.35 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b421287d-d88c-4b5d-b72d-959d7609d6eb")
+	)
+	(pad "1" smd rect
+		(at 2.925 1.5)
+		(size 1.35 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eae0c48b-3d2f-479f-b0cb-436f7823bb3c")
+	)
+	(pad "2" smd rect
+		(at -2.925 -1.5)
+		(size 1.35 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e769dd00-3f50-4f1c-806e-ac4907daeb55")
+	)
+	(pad "2" smd rect
+		(at 2.925 -1.5)
+		(size 1.35 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "34db1d0a-8b15-428f-9c2c-8dc4b22d45c5")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SW_SPST_XYECONN_TS010_4.5x4.5mm_H8.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

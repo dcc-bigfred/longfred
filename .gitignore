@@ -1,0 +1,22 @@
+# Repositories cloned by .scripts/sync (see workspace.yaml)
+/boards/longfred-v1a/
+/boards/longfred-v1b/
+
+# KiCad
+*-backups/
+*.kicad_prl
+_autosave-*
+fp-info-cache
+*.lck
+~*
+
+# Local tool state
+.pcbcraft/
+.konnect/
+snapshots/
+
+# OS / editor
+.DS_Store
+*~
+*.swp
+__pycache__/

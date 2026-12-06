@@ -1,0 +1,165 @@
+(footprint "SW_SPST_XYECONN_TS010_4.5x4.5mm_H9.0mm_COMPAT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "XYECONN TS010-TBW1EH9.0 (LCSC C22392224), 4.5x4.5 mm gull-wing tact, 9.0 mm stem, 1.8 N. Land from the XYECONN PCB welding drawing: pad 1.6x0.9 mm, centers 7.2 mm (X) by 4.5 mm (Y). Drawing pins 1 and 2 are pad 1; pins 3 and 4 are pad 2.")
+	(tags "TS010 TS010-TBW1EH9.0 C22392224 tact SPST 4.5x4.5 gull wing")
+	(property "Reference" "SW12"
+		(at 0 -3.95 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "cdec9dec-5ea5-4d6c-a563-5a44f1ad63b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "EStop"
+		(at -1.7 -3.9 0)
+		(layer "B.SilkS")
+		(uuid "5a1a977d-4c58-43f0-b137-5401e71848d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed954c61-b928-441d-a236-595a48bd9eba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Emergency-stop: MCP U5.5 GPB4 in parallel with U1.27 GPIO15 and R42 10k pull-up"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d24ddde3-7f38-447b-86b8-ce1778d4d8fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part #" "C22392222"
+		(at 13.9 -3.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1060a9d1-fb9f-44fe-8022-c7c697872226")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Wiring" "Plan: pin1 = /SW_ESTOP to U5.5 GPB4 and U1.27 GPIO15 and R42.1. Pin2 = GND. R42.2 to +3V3. On this sheet the symbol is rotated 90 deg so pin1 already sits on the GND bus and pin2 is the signal already routed to U5.5 — put the net on the pin that is not GND, do not GND both ends."
+		(at 13.9 -3.15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aecfbde0-bb42-4762-98bf-7eda459c37e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/mcp-buttons/")
+	(sheetfile "mcp-buttons.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_rect
+		(start -2.1 -2.1)
+		(end 2.1 2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7d404307-6e85-4352-871e-ae9eff9e408d")
+	)
+	(fp_rect
+		(start -4.65 -2.95)
+		(end 4.65 2.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "aadd9ef7-b955-4b37-a20e-d66516090438")
+	)
+	(fp_poly
+		(pts
+			(xy -2.25 1.25) (xy -1.25 2.25) (xy 2.25 2.25) (xy 2.25 -2.25) (xy -2.25 -2.25)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e1f87c7d-3d87-4b94-87b7-700a2bb9586e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b86c3470-56f9-414d-b92a-90a826a5f839")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -3.4 1.75)
+		(size 2 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4c2a1599-ba60-4b7b-b9b6-f291a638d7e7")
+	)
+	(pad "1" smd rect
+		(at 3.4 1.75)
+		(size 2 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7375a698-bebb-4ca3-8fa3-ae33e1d1d4cc")
+	)
+	(pad "2" smd rect
+		(at -3.4 -1.75)
+		(size 2 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "86821bb7-35fb-4f2b-9137-535f7bc8d11d")
+	)
+	(pad "2" smd rect
+		(at 3.4 -1.75)
+		(size 2 1.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "60a78379-9352-460c-bdb4-8e431b7eb252")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SW_SPST_XYECONN_TS010_4.5x4.5mm_H8.0mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

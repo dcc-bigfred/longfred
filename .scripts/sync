@@ -1,0 +1,150 @@
+#!/usr/bin/env python3
+"""Clone or update the repositories listed in workspace.yaml.
+
+For each entry: clone into `path` if it does not exist, otherwise fetch and
+bring it up to `rev`.
+
+  rev: HEAD         remote default branch (pull --ff-only)
+  rev: <branch>     that branch (pull --ff-only)
+  rev: <tag|commit> detached checkout of that revision
+
+Usage: .scripts/sync [name ...]     (no names = all repositories)
+"""
+
+import subprocess
+import sys
+from pathlib import Path
+
+sys.stdout.reconfigure(line_buffering=True)
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = ROOT / "workspace.yaml"
+
+
+def load_config(path):
+    text = path.read_text()
+    try:
+        import yaml
+    except ImportError:
+        return parse_simple_yaml(text)
+    return yaml.safe_load(text) or {}
+
+
+def parse_simple_yaml(text):
+    """Fallback for the workspace.yaml shape: nested mappings of scalars."""
+    root = {}
+    stack = [(-1, root)]
+    for raw in text.splitlines():
+        line = raw.split(" #", 1)[0].rstrip()
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        indent = len(line) - len(line.lstrip())
+        key, _, value = line.strip().partition(":")
+        while stack[-1][0] >= indent:
+            stack.pop()
+        parent = stack[-1][1]
+        value = value.strip().strip("'\"")
+        if value:
+            parent[key] = value
+        else:
+            parent[key] = {}
+            stack.append((indent, parent[key]))
+    return root
+
+
+def git(*args, cwd=None, check=True, capture=False):
+    return subprocess.run(
+        ["git", *args],
+        cwd=cwd,
+        check=check,
+        text=True,
+        stdout=subprocess.PIPE if capture else None,
+    )
+
+
+def is_remote_branch(dest, rev):
+    probe = git("show-ref", "--verify", "--quiet", f"refs/remotes/origin/{rev}",
+                cwd=dest, check=False)
+    return probe.returncode == 0
+
+
+def current_branch(dest):
+    out = git("symbolic-ref", "--quiet", "--short", "HEAD", cwd=dest,
+              check=False, capture=True)
+    return out.stdout.strip() if out.returncode == 0 else None
+
+
+def default_branch(dest):
+    git("remote", "set-head", "origin", "--auto", cwd=dest, check=False, capture=True)
+    out = git("symbolic-ref", "--short", "refs/remotes/origin/HEAD", cwd=dest,
+              check=False, capture=True)
+    return out.stdout.strip().removeprefix("origin/") if out.returncode == 0 else None
+
+
+def clone(repo, dest, rev):
+    print(f"  clone {repo} -> {dest.relative_to(ROOT)}")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    git("clone", repo, str(dest))
+    if rev != "HEAD":
+        checkout(dest, rev)
+
+
+def checkout(dest, rev):
+    if is_remote_branch(dest, rev):
+        if current_branch(dest) != rev:
+            exists = git("show-ref", "--verify", "--quiet", f"refs/heads/{rev}",
+                         cwd=dest, check=False).returncode == 0
+            if exists:
+                git("checkout", rev, cwd=dest)
+            else:
+                git("checkout", "-b", rev, "--track", f"origin/{rev}", cwd=dest)
+    else:
+        git("checkout", "--detach", rev, cwd=dest)
+
+
+def update(dest, rev):
+    print(f"  update {dest.relative_to(ROOT)} ({rev})")
+    git("fetch", "--tags", "origin", cwd=dest)
+    if rev == "HEAD":
+        branch = default_branch(dest)
+        if branch is None:
+            raise RuntimeError("cannot tell the remote default branch")
+        rev = branch
+    checkout(dest, rev)
+    if current_branch(dest) is not None:
+        git("pull", "--ff-only", cwd=dest)
+
+
+def sync(name, entry):
+    path, repo = entry.get("path"), entry.get("repo")
+    rev = str(entry.get("rev") or "HEAD")
+    if not path or not repo:
+        raise RuntimeError("entry needs both 'path' and 'repo'")
+    dest = ROOT / path
+    print(f"[{name}]")
+    if not dest.exists():
+        clone(repo, dest, rev)
+    elif not (dest / ".git").exists():
+        raise RuntimeError(f"{path} exists but is not a git repository")
+    else:
+        update(dest, rev)
+
+
+def main(argv):
+    repos = load_config(CONFIG).get("repositories") or {}
+    wanted = argv or list(repos)
+    unknown = [n for n in wanted if n not in repos]
+    if unknown:
+        sys.exit(f"unknown repositories: {', '.join(unknown)} (known: {', '.join(repos)})")
+    failed = []
+    for name in wanted:
+        try:
+            sync(name, repos[name])
+        except (subprocess.CalledProcessError, RuntimeError) as err:
+            print(f"  error: {err}", file=sys.stderr)
+            failed.append(name)
+    if failed:
+        sys.exit(f"failed: {', '.join(failed)}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

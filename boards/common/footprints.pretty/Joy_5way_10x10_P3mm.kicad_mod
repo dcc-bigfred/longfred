@@ -1,0 +1,147 @@
+(footprint "Joy_5way_10x10_P3mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "5-way 10x10mm thumb joystick, 6-pin THT, 3mm pitch (Botland AKS-13642 class)")
+	(property "Reference" "REF**"
+		(at 0 -3.8 0)
+		(layer "F.SilkS")
+		(uuid "54d66598-ff58-4cca-8f8d-1adecb509ae2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Joy_5way_10x10_P3mm"
+		(at 0 3.8 0)
+		(layer "F.Fab")
+		(uuid "fa1d12d8-048f-485c-add1-b03070b9efd1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f89e602e-15a5-423b-8ac8-6692249e6f74")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41f4d4d7-62ca-4f0d-bbf8-0ac3d75d221b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.95 -2.45)
+		(end 3.95 2.45)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e99ef7a7-460a-4205-9b40-56fe12d5eb51")
+	)
+	(fp_circle
+		(center -4.35 -1.5)
+		(end -4.2 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ecb2c3dc-a447-450b-9bfe-b7fe053c552d")
+	)
+	(fp_rect
+		(start -4.3 -2.8)
+		(end 4.3 2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d9b4b781-35a7-4b36-8dc1-14f16d7811f9")
+	)
+	(fp_poly
+		(pts
+			(xy -5 -4) (xy -4 -5) (xy 5 -5) (xy 5 5) (xy -5 5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6b812657-71eb-4aa7-b67f-2530ca93a2d2")
+	)
+	(pad "1" thru_hole circle
+		(at -3 -1.5)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a2307de2-e956-4aa9-9f96-a9d7039ce963")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -1.5)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "07d447a5-3f02-45b2-b360-4d09bec157e2")
+	)
+	(pad "3" thru_hole circle
+		(at 3 -1.5)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "443e55c9-cf72-414c-8f7f-ee7382cb1956")
+	)
+	(pad "4" thru_hole circle
+		(at -3 1.5)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ddaf7c24-4432-42cf-ae0f-b00b3e394731")
+	)
+	(pad "5" thru_hole circle
+		(at 0 1.5)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f03e9888-438a-4f00-b4fa-656a89aa1d0f")
+	)
+	(pad "6" thru_hole circle
+		(at 3 1.5)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "823058d8-ee56-4419-8a4e-6106ae79d80f")
+	)
+	(embedded_fonts no)
+)

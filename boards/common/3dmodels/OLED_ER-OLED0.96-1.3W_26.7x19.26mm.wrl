@@ -1,0 +1,655 @@
+#VRML V2.0 utf8
+# Simplified envelope of EastRising ER-OLED0.96-1.3W (top-contact FPC).
+# Not vendor CAD. Units are KiCad legacy VRML (1 unit = 0.1 inch).
+# Origin at the glass center. Lit face is +Z, bottom of the glass at Z=0.
+# FPC is stored at model -Y. KiCad's 3D scene maps model +Y onto footprint -Y,
+# so the tail appears on footprint +Y. Pin 1 is the -X gold finger.
+# Glass 26.70 x 19.26 x 1.40 mm (sheet 1.4.2, 1.4±0.1). FPC 15.5 mm wide, 0.2 mm thick,
+# 12.0 mm past the glass, stiffener on the last 4.5 mm.
+Transform {
+  translation 0.0000 0.0000 0.2756
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.100 0.100 0.110
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 10.5118 7.5827 0.5512 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.0000 0.0000 0.5413
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.020 0.020 0.025
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 10.1181 5.6693 0.0197 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.0000 0.0000 0.5472
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.820 0.820 0.840
+          emissiveColor 0.250 0.250 0.260
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 8.5606 4.2772 0.0079 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.0000 -5.1890 0.0394
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.720 0.420 0.100
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 6.1024 3.1102 0.0787 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.0000 -7.6299 0.0394
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.400 0.240 0.080
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 6.1024 1.7717 0.0787 }
+    }
+  ]
+}
+
+Transform {
+  translation -2.8543 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -2.6575 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -2.4606 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -2.2638 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -2.0669 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -1.8701 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -1.6732 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -1.4764 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -1.2795 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -1.0827 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -0.8858 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -0.6890 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -0.4921 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -0.2953 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -0.0984 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.0984 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.2953 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.4921 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.6890 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 0.8858 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 1.0827 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 1.2795 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 1.4764 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 1.6732 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 1.8701 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 2.0669 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 2.2638 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 2.4606 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 2.6575 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation 2.8543 -8.3583 0.0846
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.830 0.680 0.220
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.1181 0.1969 0.0118 }
+    }
+  ]
+}
+
+Transform {
+  translation -4.8819 -3.3465 0.5590
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.920 0.920 0.900
+          emissiveColor 0.000 0.000 0.000
+          specularColor 0.15 0.15 0.15
+          ambientIntensity 0.2
+          shininess 0.15
+        }
+      }
+      geometry Box { size 0.2756 0.2756 0.0157 }
+    }
+  ]
+}

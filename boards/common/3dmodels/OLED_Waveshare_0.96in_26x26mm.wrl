@@ -1,0 +1,72 @@
+#VRML V2.0 utf8
+# Simplified envelope of Waveshare 0.96inch OLED Module (C/D/E).
+# Not the vendor CAD. Units are KiCad legacy VRML (1 unit = 0.1 inch).
+# PCB 26x26x1.6 mm, bottom at Z=0. Header plastic is on the back (negative Z).
+Transform {
+  translation 0.0000 0.0000 0.3150
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.050 0.280 0.620
+          emissiveColor 0 0 0
+          specularColor 0.2 0.2 0.2
+          ambientIntensity 0.2
+          shininess 0.2
+        }
+      }
+      geometry Box { size 10.2362 10.2362 0.6299 }
+    }
+  ]
+}
+Transform {
+  translation 0.0000 -0.1378 0.8661
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.020 0.020 0.030
+          emissiveColor 0 0 0
+          specularColor 0.2 0.2 0.2
+          ambientIntensity 0.2
+          shininess 0.2
+        }
+      }
+      geometry Box { size 9.7244 6.5354 0.4724 }
+    }
+  ]
+}
+Transform {
+  translation 0.0000 -0.7283 1.1614
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.020 0.050 0.180
+          emissiveColor 0 0 0
+          specularColor 0.2 0.2 0.2
+          ambientIntensity 0.2
+          shininess 0.2
+        }
+      }
+      geometry Box { size 8.5591 4.4016 0.1181 }
+    }
+  ]
+}
+Transform {
+  translation 0.0000 -3.7008 -0.5000
+  children [
+    Shape {
+      appearance Appearance {
+        material Material {
+          diffuseColor 0.050 0.050 0.050
+          emissiveColor 0 0 0
+          specularColor 0.2 0.2 0.2
+          ambientIntensity 0.2
+          shininess 0.2
+        }
+      }
+      geometry Box { size 7.0000 1.0000 1.0000 }
+    }
+  ]
+}
