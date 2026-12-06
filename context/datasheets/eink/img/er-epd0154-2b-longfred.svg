@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="860" viewBox="0 0 1100 860">
+<rect width="1100" height="860" fill="#fbfaf6"/>
+<defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#0b4f8a"/>
+            </marker>
+            </defs>
+<text x="550.00" y="28.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" >ER-EPD0154-2B a longfred-v1a</text>
+<text x="550.00" y="50.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="middle" >Sześć linii SPI już jest na J5. Gniazda 24 pin i pompy na schemacie jeszcze nie ma.</text>
+<rect x="28.00" y="74.00" width="250.00" height="250.00" fill="#ffffff" stroke="#c5ced6" stroke-width="1.2" />
+<rect x="28.00" y="74.00" width="250.00" height="28.00" fill="#eef2f5" stroke="none" stroke-width="0" />
+<line x1="28.00" y1="102.00" x2="278.00" y2="102.00" stroke="#c5ced6" stroke-width="1" />
+<text x="40.00" y="93.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" >ESP32-C6, już na płytce</text>
+<text x="40.00" y="124.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GPIO19  EPD_SCK</text>
+<text x="40.00" y="142.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GPIO18  EPD_MOSI</text>
+<text x="40.00" y="160.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GPIO20  EPD_CS</text>
+<text x="40.00" y="178.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GPIO21  EPD_DC</text>
+<text x="40.00" y="196.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GPIO22  EPD_RST</text>
+<text x="40.00" y="214.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GPIO23  EPD_BUSY</text>
+<text x="40.00" y="232.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" ></text>
+<text x="40.00" y="250.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Te same sieci są na J5,</text>
+<text x="40.00" y="268.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >piny 5–10.</text>
+<rect x="320.00" y="74.00" width="250.00" height="250.00" fill="#ffffff" stroke="#c5ced6" stroke-width="1.2" />
+<rect x="320.00" y="74.00" width="250.00" height="28.00" fill="#eef2f5" stroke="none" stroke-width="0" />
+<line x1="320.00" y1="102.00" x2="570.00" y2="102.00" stroke="#c5ced6" stroke-width="1" />
+<text x="332.00" y="93.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" >J5, goldpin 2×5</text>
+<text x="332.00" y="124.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >1  GND</text>
+<text x="332.00" y="142.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >2  +3V3</text>
+<text x="332.00" y="160.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >5  EPD_SCK</text>
+<text x="332.00" y="178.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >6  EPD_MOSI</text>
+<text x="332.00" y="196.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >7  EPD_CS</text>
+<text x="332.00" y="214.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >8  EPD_DC</text>
+<text x="332.00" y="232.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >9  EPD_RST</text>
+<text x="332.00" y="250.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >10 EPD_BUSY</text>
+<text x="332.00" y="268.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" ></text>
+<text x="332.00" y="286.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Piny 3 i 4 to I2C. Ten panel</text>
+<text x="332.00" y="304.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >ich nie używa.</text>
+<rect x="612.00" y="74.00" width="456.00" height="250.00" fill="#ffffff" stroke="#c5ced6" stroke-width="1.2" />
+<rect x="612.00" y="74.00" width="456.00" height="28.00" fill="#eef2f5" stroke="none" stroke-width="0" />
+<line x1="612.00" y1="102.00" x2="1068.00" y2="102.00" stroke="#c5ced6" stroke-width="1" />
+<text x="624.00" y="93.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Palce taśmy, 4-wire SPI</text>
+<text x="624.00" y="124.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >13 CSL   zegar, z EPD_SCK</text>
+<text x="624.00" y="142.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >14 SDA   dane, z EPD_MOSI. To nie jest I2C płytki</text>
+<text x="624.00" y="160.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >12 CS#   EPD_CS</text>
+<text x="624.00" y="178.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >11 D/C#  EPD_DC, poziom przez cały bajt</text>
+<text x="624.00" y="196.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >10 RES#  EPD_RST</text>
+<text x="624.00" y="214.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >9  BUSY  EPD_BUSY. Wysoki = kontroler zajęty</text>
+<text x="624.00" y="232.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >8  BS1   masa. Zostaje 4-wire SPI</text>
+<text x="624.00" y="250.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >15 VDDIO i 16 VCI   +3V3, zwarte razem</text>
+<text x="624.00" y="268.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >17 VSS   masa</text>
+<line x1="278.00" y1="140.00" x2="320.00" y2="140.00" stroke="#0b4f8a" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="570.00" y1="140.00" x2="612.00" y2="140.00" stroke="#0b4f8a" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="278.00" y1="176.00" x2="320.00" y2="176.00" stroke="#0b4f8a" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="570.00" y1="176.00" x2="612.00" y2="176.00" stroke="#0b4f8a" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="278.00" y1="212.00" x2="320.00" y2="212.00" stroke="#0b4f8a" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="570.00" y1="212.00" x2="612.00" y2="212.00" stroke="#0b4f8a" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="28.00" y="356.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Pompa, której taśma wymaga, a której na płytce nie ma</text>
+<text x="28.00" y="378.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" >SSD1681, tabela 12-1. Plan J11 w context/plans/eink.md. Na schemacie longfred-v1a tych części nie ma.</text>
+<rect x="28.00" y="396.00" width="1044.00" height="26.00" fill="#eef2f5" stroke="#c5ced6" stroke-width="1" />
+<text x="40.00" y="414.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >Gdzie</text>
+<text x="180.00" y="414.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >Sieć panelu</text>
+<text x="380.00" y="414.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >Co ma przy niej siedzieć</text>
+<rect x="28.00" y="422.00" width="1044.00" height="30.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="442.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >+3V3</text>
+<text x="180.00" y="442.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >VCI, VDDIO</text>
+<text x="380.00" y="442.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Piny 16 i 15. C0 1 µF przy VCI. L1 47 µH stąd do węzła klucza.</text>
+<rect x="28.00" y="452.00" width="1044.00" height="30.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="472.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >wyjście</text>
+<text x="180.00" y="472.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >VDD, pin 18</text>
+<text x="380.00" y="472.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Regulator 1,8 V. C1 1 µF do masy. Nie łączyć z +3V3.</text>
+<rect x="28.00" y="482.00" width="1044.00" height="30.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="502.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >otwarty</text>
+<text x="180.00" y="502.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >VPP, pin 19</text>
+<text x="380.00" y="502.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Programowanie OTP, 7,5 V. Pilot OTP nie zapisuje.</text>
+<rect x="28.00" y="512.00" width="1044.00" height="30.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="532.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy gnieździe</text>
+<text x="180.00" y="532.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >GDR, RESE</text>
+<text x="380.00" y="532.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Pin 2 bramka NMOS, pin 3 źródło. R1 2,2 Ω z RESE do masy.</text>
+<rect x="28.00" y="542.00" width="1044.00" height="30.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="562.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy gnieździe</text>
+<text x="180.00" y="562.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >VGH, VGL</text>
+<text x="380.00" y="562.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Pin 21 do 20 V, pin 23 około −VGH. C2 i C4, po 1 µF, 25 V.</text>
+<rect x="28.00" y="572.00" width="1044.00" height="30.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="592.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy gnieździe</text>
+<text x="180.00" y="592.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >VSH1, VSH2, VSL</text>
+<text x="380.00" y="592.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Piny 20, 5 i 22. Do +17 V i −17 V. C5, C6, C7 po 1 µF, 25 V.</text>
+<rect x="28.00" y="602.00" width="1044.00" height="30.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="622.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy gnieździe</text>
+<text x="180.00" y="622.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >VCOM</text>
+<text x="380.00" y="622.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Pin 24. C8 1 µF, X7R, 25 V. Napięcie stałe około −0,2 do −3 V.</text>
+<rect x="28.00" y="632.00" width="1044.00" height="30.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="40.00" y="652.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >otwarte</text>
+<text x="180.00" y="652.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >NC, TSCL, TSDA</text>
+<text x="380.00" y="652.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Piny 1 i 4 osobno. Piny 6 i 7 to czujnik w kontrolerze, nie I2C płytki.</text>
+<text x="28.00" y="690.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="600" text-anchor="start" >Klucz: NMOS Vds ≥ 30 V, Vgs(th) typ. 0,9 V. Diody Schottky’ego Vr ≥ 30 V, If ≥ 500 mA. Pętla zostaje przy gnieździe.</text>
+<text x="28.00" y="712.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >J5 może przyjąć moduł, który tę pompę ma już u siebie. Surowa taśma ER-EPD0154-2B w sam goldpin nie wejdzie.</text>
+</svg>

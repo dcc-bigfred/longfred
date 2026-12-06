@@ -20,3 +20,7 @@ snapshots/
 *~
 *.swp
 __pycache__/
+
+# More repositories cloned by .scripts/sync
+/firmware/
+/context/additional-knowledge/

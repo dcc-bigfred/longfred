@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780">
+<rect width="1100" height="780" fill="#fbfaf6"/>
+<defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#0b4f8a"/>
+            </marker>
+            <marker id="arrd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#1c2430"/>
+            </marker>
+            </defs>
+<text x="550.00" y="30.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" >ER-OLED0.96-1.3W na longfred-v1a, złącze J10</text>
+<text x="550.00" y="52.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="middle" >Zworki z fabryki stoją w SPI. I2C wymaga przecięcia JP1–JP3 i czterech kropli cyny.</text>
+<rect x="36.00" y="78.00" width="300.00" height="250.00" fill="#ffffff" stroke="#c5ced6" stroke-width="1.2" />
+<rect x="36.00" y="78.00" width="300.00" height="28.00" fill="#eef2f5" stroke="none" stroke-width="0" />
+<line x1="36.00" y1="106.00" x2="336.00" y2="106.00" stroke="#c5ced6" stroke-width="1" />
+<text x="48.00" y="97.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" >ESP32-C6</text>
+<text x="48.00" y="126.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO19  EPD_SCK</text>
+<text x="48.00" y="144.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO18  EPD_MOSI</text>
+<text x="48.00" y="162.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO20  EPD_CS</text>
+<text x="48.00" y="180.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO21  EPD_DC</text>
+<text x="48.00" y="198.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO22  EPD_RST</text>
+<text x="48.00" y="216.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO7   I2C_SCL</text>
+<text x="48.00" y="234.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >GPIO6   I2C_SDA</text>
+<text x="48.00" y="252.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" ></text>
+<text x="48.00" y="270.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Pull-up I2C: R17 i R18, 2,2 kΩ</text>
+<text x="48.00" y="288.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >do +3V3, wspólne z resztą magistrali</text>
+<rect x="390.00" y="78.00" width="300.00" height="250.00" fill="#ffffff" stroke="#c5ced6" stroke-width="1.2" />
+<rect x="390.00" y="78.00" width="300.00" height="28.00" fill="#eef2f5" stroke="none" stroke-width="0" />
+<line x1="390.00" y1="106.00" x2="690.00" y2="106.00" stroke="#c5ced6" stroke-width="1" />
+<text x="402.00" y="97.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Zworki przy J10</text>
+<text x="402.00" y="126.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >JP1  BS1    1–2 masa = SPI</text>
+<text x="402.00" y="144.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >            2–3 +3V3 = I2C</text>
+<text x="402.00" y="162.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >JP2  D0     1–2 GPIO19</text>
+<text x="402.00" y="180.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >            2–3 GPIO7</text>
+<text x="402.00" y="198.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >JP3  D1     1–2 GPIO18</text>
+<text x="402.00" y="216.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >            2–3 GPIO6</text>
+<text x="402.00" y="234.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >JP4  D2–D1  otwarta = SPI</text>
+<text x="402.00" y="252.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >            zwarta = I2C</text>
+<text x="402.00" y="270.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" ></text>
+<text x="402.00" y="288.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Mostki 1–2 na JP1–JP3 są z miedzi.</text>
+<text x="402.00" y="306.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >JP4 jest otwarta. Poza BOM.</text>
+<rect x="744.00" y="78.00" width="320.00" height="250.00" fill="#ffffff" stroke="#c5ced6" stroke-width="1.2" />
+<rect x="744.00" y="78.00" width="320.00" height="28.00" fill="#eef2f5" stroke="none" stroke-width="0" />
+<line x1="744.00" y1="106.00" x2="1064.00" y2="106.00" stroke="#c5ced6" stroke-width="1" />
+<text x="756.00" y="97.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="700" text-anchor="start" >J10, palce taśmy</text>
+<text x="756.00" y="126.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >11  BS1</text>
+<text x="756.00" y="144.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >18  D0    zegar</text>
+<text x="756.00" y="162.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >19  D1    dane</text>
+<text x="756.00" y="180.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >20  D2    tylko I2C, SDAout</text>
+<text x="756.00" y="198.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >13  CS#   GPIO20, R44 10 kΩ do +3V3</text>
+<text x="756.00" y="216.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >15  D/C#  GPIO21</text>
+<text x="756.00" y="234.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >14  RES#  GPIO22, R45 10 kΩ do +3V3</text>
+<text x="756.00" y="252.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" ></text>
+<text x="756.00" y="270.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >W I2C: CS# i D/C# stale nisko.</text>
+<text x="756.00" y="288.00" fill="#1d6b45" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >D/C# nisko to adres 0x3C.</text>
+<line x1="336.00" y1="150.00" x2="390.00" y2="150.00" stroke="#0b4f8a" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="690.00" y1="150.00" x2="744.00" y2="150.00" stroke="#0b4f8a" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="336.00" y1="186.00" x2="390.00" y2="186.00" stroke="#0b4f8a" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="690.00" y1="186.00" x2="744.00" y2="186.00" stroke="#0b4f8a" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="336.00" y1="222.00" x2="390.00" y2="222.00" stroke="#0b4f8a" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="690.00" y1="222.00" x2="744.00" y2="222.00" stroke="#0b4f8a" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="36.00" y="360.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Zasilanie i elementy, które nie zależą od zworek</text>
+<rect x="36.00" y="378.00" width="1028.00" height="28.00" fill="#eef2f5" stroke="#c5ced6" stroke-width="1" />
+<text x="48.00" y="397.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >Skąd</text>
+<text x="180.00" y="397.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >Dokąd</text>
+<text x="360.00" y="397.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >Na płytce</text>
+<rect x="36.00" y="406.00" width="1028.00" height="32.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="427.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >+3V3</text>
+<text x="180.00" y="427.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >pin 9 VDD</text>
+<text x="360.00" y="427.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >C33 1 µF i C35 100 nF do masy. Logika na tym samym poziomie co GPIO.</text>
+<rect x="36.00" y="438.00" width="1028.00" height="32.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="459.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >VIN_LDO</text>
+<text x="180.00" y="459.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >pin 6 VBAT</text>
+<text x="360.00" y="459.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >C32 4,7 µF do masy. Pompa chce 3,5–4,2 V. Nie podłączać tu +3V3.</text>
+<rect x="36.00" y="470.00" width="1028.00" height="32.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="491.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >masa</text>
+<text x="180.00" y="491.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >piny masy</text>
+<text x="360.00" y="491.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >1, 8, 10, 12, 16, 17, 21–25, 29 i 30. BS0 i BS2 na stałe, więc tylko SPI i I2C.</text>
+<rect x="36.00" y="502.00" width="1028.00" height="32.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="523.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy J10</text>
+<text x="180.00" y="523.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >pin 28 VCC</text>
+<text x="360.00" y="523.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >C31 i C36, po 1 µF, tylko do masy. Wyjście pompy 7–7,5 V. Nigdzie dalej.</text>
+<rect x="36.00" y="534.00" width="1028.00" height="32.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="555.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy J10</text>
+<text x="180.00" y="555.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >pin 27 VCOMH</text>
+<text x="360.00" y="555.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >C34 4,7 µF X7R 25 V do masy. Około 6 V przy komendzie 0xDB, 0x40.</text>
+<rect x="36.00" y="566.00" width="1028.00" height="32.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="587.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy J10</text>
+<text x="180.00" y="587.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >pin 26 IREF</text>
+<text x="360.00" y="587.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >R43 442 kΩ do masy. Karta daje 390 kΩ. Prąd niższy o 11,8%.</text>
+<rect x="36.00" y="598.00" width="1028.00" height="32.00" fill="#ffffff" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="619.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >przy J10</text>
+<text x="180.00" y="619.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >piny 4–5 i 2–3</text>
+<text x="360.00" y="619.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >C29 i C30, po 1 µF. Kondensatory latające pompy, krótkie pętle.</text>
+<rect x="36.00" y="630.00" width="1028.00" height="32.00" fill="#f6f4ef" stroke="#e1e6eb" stroke-width="0.6" />
+<text x="48.00" y="651.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" >nigdzie</text>
+<text x="180.00" y="651.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="600" text-anchor="start" >pin 7 NC</text>
+<text x="360.00" y="651.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Zostaje otwarty. Nie zwierać z pinem 1 ani z pinem 30.</text>
+<text x="36.00" y="690.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="600" text-anchor="start" >Gniazdo: Hirose FH34SRJ-30S-0.5SH(50), styk z obu stron, taśma 0,3 mm, zamek od góry. Nie FH12.</text>
+<text x="36.00" y="712.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >VIN_LDO jest za kołyską J3, przed LDO 3,3 V. Przy wyłączonej kołysce szkło też jest bez zasilania.</text>
+</svg>

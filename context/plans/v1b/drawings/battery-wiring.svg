@@ -1,0 +1,533 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1940" viewBox="0 0 1900 1940">
+<rect width="1900" height="1940" fill="#fbfaf7"/>
+<text x="30.0" y="40.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" text-anchor="start" font-weight="bold" fill="#222">LongFred v1b — wejście ogniwa i ochrona przed odwrotną polaryzacją: BAT_CELL, BAT_N, BATP_G, BATP_DET, BAT_NTC</text>
+<text x="30.0" y="64.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#555">Źródła: plany v1b 002 §1.2–§1.3, 003 §2.1, 005 (Ogniwo i ładowarka, szerokości) · karta FS8205A · sieci z eksportu kicad-cli · PCB z pcbnew 2026-11-26</text>
+<rect x="205.0" y="90.0" width="570.0" height="690.0" rx="14" fill="#c4320a" fill-opacity="0.09" stroke="#c4320a" stroke-width="2.2" stroke-dasharray="10 6"/>
+<text x="219.0" y="114.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#c4320a">A · przy J2 / J12 (Q6 ≤ 10 mm od obu złączy)</text>
+<text x="219.0" y="133.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#c4320a">pętla BAT_N → Q6 → GND krótka i szeroka; węzły bramek małe</text>
+<rect x="1010.0" y="90.0" width="330.0" height="690.0" rx="14" fill="#1f4fd1" fill-opacity="0.09" stroke="#1f4fd1" stroke-width="2.2" stroke-dasharray="10 6"/>
+<text x="1024.0" y="114.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1f4fd1">B · przy U3</text>
+<text x="1024.0" y="133.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1f4fd1">C3 ≤ 3 mm od BAT (13/14); D8 przy TS (11)</text>
+<rect x="1355.0" y="90.0" width="515.0" height="250.0" rx="14" fill="#1a7f37" fill-opacity="0.09" stroke="#1a7f37" stroke-width="2.2" stroke-dasharray="10 6"/>
+<text x="1369.0" y="114.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#1a7f37">C · przy U1 (≤ 3 mm od pinu 23)</text>
+<text x="1369.0" y="133.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#1a7f37">dzielnik VBAT_ADC: węzeł 117 kΩ przy ADC</text>
+<rect x="790.0" y="200.0" width="205.0" height="580.0" rx="10" fill="#eef2f7" fill-opacity="1.0" stroke="#8aa0bf" stroke-width="1.5"/>
+<text x="892.0" y="590.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#34507a">ścieżki</text>
+<text x="800.0" y="612.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">BAT_CELL J2 → U3: 1,0 mm</text>
+<text x="800.0" y="627.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">  F.Cu (do ~1,3 A)</text>
+<text x="800.0" y="642.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">BAT_CELL → R7: długo</text>
+<text x="800.0" y="657.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">  (W9, B.Cu / In2),</text>
+<text x="800.0" y="672.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">  dzielnik przy U1</text>
+<text x="800.0" y="687.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">BAT_NTC / TS: 0,2 mm</text>
+<text x="800.0" y="702.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">BATP_G, BATP_DET: 0,2 mm,</text>
+<text x="800.0" y="717.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#34507a">  krótko, przy Q6/Q7</text>
+<rect x="40.0" y="120.0" width="140.0" height="500.0" rx="8" fill="#f2f4ff" fill-opacity="1.0" stroke="#1f4fd1" stroke-width="2"/>
+<text x="110.0" y="146.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1f4fd1">J2</text>
+<text x="110.0" y="164.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">JST PH S3B-PH-SM4-TB</text>
+<text x="110.0" y="178.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">ogniwo LiPo 1S</text>
+<text x="172.0" y="234.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f4fd1">+ 1</text>
+<polyline points="180.0,230.0 205.0,230.0" fill="none" stroke="#1f4fd1" stroke-width="2" stroke-linejoin="round"/>
+<text x="172.0" y="384.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f4fd1">− 2</text>
+<polyline points="180.0,380.0 205.0,380.0" fill="none" stroke="#1f4fd1" stroke-width="2" stroke-linejoin="round"/>
+<text x="172.0" y="564.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1f4fd1">T 3</text>
+<polyline points="180.0,560.0 205.0,560.0" fill="none" stroke="#1f4fd1" stroke-width="2" stroke-linejoin="round"/>
+<text x="110.0" y="600.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1" font-style="italic">MP: pady mocujące</text>
+<rect x="40.0" y="650.0" width="140.0" height="120.0" rx="8" fill="#f2f4ff" fill-opacity="1.0" stroke="#1f4fd1" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="110.0" y="674.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f4fd1">J12 (DNP)</text>
+<text x="110.0" y="690.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">goldpin 1×3, bez klucza</text>
+<text x="52.0" y="716.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1f4fd1">1</text>
+<polyline points="64.0,712.0 90.0,712.0" fill="none" stroke="#b42318" stroke-width="2" stroke-linejoin="round"/>
+<text x="94.0" y="716.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11" text-anchor="start" font-weight="bold" fill="#b42318">/BAT_CELL</text>
+<text x="52.0" y="736.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1f4fd1">2</text>
+<polyline points="64.0,732.0 90.0,732.0" fill="none" stroke="#7a3fb0" stroke-width="2" stroke-linejoin="round"/>
+<text x="94.0" y="736.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11" text-anchor="start" font-weight="bold" fill="#7a3fb0">/BAT_N</text>
+<text x="52.0" y="756.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1f4fd1">3</text>
+<polyline points="64.0,752.0 90.0,752.0" fill="none" stroke="#1a7f37" stroke-width="2" stroke-linejoin="round"/>
+<text x="94.0" y="756.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="11" text-anchor="start" font-weight="bold" fill="#1a7f37">/BAT_NTC</text>
+<text x="192.0" y="700.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">równolegle z J2 —</text>
+<text x="192.0" y="714.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">te same sieci,</text>
+<text x="192.0" y="728.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">Q6 ≤ 10 mm od J12</text>
+<polyline points="205.0,230.0 1180.0,230.0" fill="none" stroke="#b42318" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="220.0" y="220.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#b42318">/BAT_CELL</text>
+<text x="330.0" y="220.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b42318" font-style="italic">1,0 mm</text>
+<circle cx="380.0" cy="230.0" r="4.5" fill="#b42318"/>
+<polyline points="380.0,230.0 380.0,246.0" fill="none" stroke="#b42318" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="366.0" y="246.0" width="28.0" height="46.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="360.0" y="267.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#5a4300">R68</text>
+<text x="360.0" y="283.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="end" font-weight="normal" fill="#5a4300">1 MΩ</text>
+<text x="398.0" y="258.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b54708">1</text>
+<text x="398.0" y="289.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b54708">2</text>
+<polyline points="380.0,292.0 380.0,310.0 700.0,310.0" fill="none" stroke="#b54708" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="392.0" y="302.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#b54708">/BATP_G</text>
+<circle cx="410.0" cy="270.0" r="11" fill="#c4320a"/>
+<text x="410.0" y="274.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">2</text>
+<rect x="440.0" y="350.0" width="170.0" height="110.0" rx="8" fill="#eef4ff" fill-opacity="1.0" stroke="#1f4fd1" stroke-width="2"/>
+<text x="525.0" y="398.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f4fd1">Q6  FS8205A</text>
+<text x="525.0" y="414.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">2× NMOS, wspólny dren</text>
+<text x="525.0" y="428.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">SOT-23-6</text>
+<text x="470.0" y="366.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4fd1">G1 6</text>
+<text x="580.0" y="366.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4fd1">G2 4</text>
+<text x="446.0" y="384.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1f4fd1">S1 1</text>
+<text x="604.0" y="384.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#1f4fd1">S2 3</text>
+<text x="525.0" y="452.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4fd1">D 2 ‖ 5 (wewnątrz)</text>
+<circle cx="470.0" cy="310.0" r="4.5" fill="#b54708"/>
+<polyline points="470.0,310.0 470.0,350.0" fill="none" stroke="#b54708" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="580.0" cy="310.0" r="4.5" fill="#b54708"/>
+<polyline points="580.0,310.0 580.0,350.0" fill="none" stroke="#b54708" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="205.0,380.0 440.0,380.0" fill="none" stroke="#7a3fb0" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="220.0" y="370.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#7a3fb0">/BAT_N</text>
+<text x="212.0" y="402.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#7a3fb0" font-style="italic">minus ogniwa —</text>
+<text x="212.0" y="416.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#7a3fb0" font-style="italic">NIE masa płytki;</text>
+<text x="212.0" y="430.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#7a3fb0" font-style="italic">1,0 mm / pole</text>
+<circle cx="425.0" cy="362.0" r="11" fill="#c4320a"/>
+<text x="425.0" y="366.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">1</text>
+<polyline points="610.0,380.0 630.0,380.0" fill="none" stroke="#444" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="630.0,380.0 630.0,390.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="619.0,390.0 641.0,390.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="623.0,394.0 637.0,394.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="627.0,398.0 633.0,398.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<text x="525.0" y="478.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1" font-style="italic">pady 2 i 5: pole miedzi (ciepło ~0,1 W),</text>
+<text x="525.0" y="491.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1" font-style="italic">bez innych połączeń (sieć /Q6_D)</text>
+<text x="525.0" y="504.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#444" font-style="italic">S2 → pole GND, 3–4 przelotki przy pinie 3</text>
+<rect x="660.0" y="520.0" width="100.0" height="100.0" rx="8" fill="#eef4ff" fill-opacity="1.0" stroke="#1f4fd1" stroke-width="2"/>
+<text x="710.0" y="568.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1f4fd1">Q7</text>
+<text x="710.0" y="584.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">2N7002</text>
+<text x="710.0" y="536.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4fd1">D 3</text>
+<text x="666.0" y="604.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1f4fd1">G 1</text>
+<text x="710.0" y="615.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1f4fd1">S 2</text>
+<polyline points="700.0,310.0 710.0,310.0 710.0,520.0" fill="none" stroke="#b54708" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="710.0,620.0 710.0,632.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="710.0,632.0 710.0,642.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="699.0,642.0 721.0,642.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="703.0,646.0 717.0,646.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="707.0,650.0 713.0,650.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="530.0,600.0 560.0,600.0" fill="none" stroke="#7a3fb0" stroke-width="2" stroke-linejoin="round"/>
+<text x="526.0" y="604.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="end" font-weight="bold" fill="#7a3fb0">/BAT_N</text>
+<text x="526.0" y="618.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#7a3fb0" font-style="italic">(od Q6.1)</text>
+<rect x="560.0" y="586.0" width="70.0" height="28.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="595.0" y="605.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#5a4300">R69  100 kΩ</text>
+<text x="558.0" y="582.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">1</text>
+<text x="632.0" y="582.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b54708">2</text>
+<polyline points="630.0,600.0 660.0,600.0" fill="none" stroke="#0e7490" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="600.0" y="628.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#0e7490">/BATP_DET</text>
+<circle cx="645.0" cy="585.0" r="11" fill="#c4320a"/>
+<text x="645.0" y="589.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">3</text>
+<text x="470.0" y="660.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#c4320a" font-style="italic">R69 przy bramce Q7 (ESD), Q7 obok Q6:</text>
+<text x="470.0" y="674.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#c4320a" font-style="italic">węzeł BATP_G (1 MΩ) krótki</text>
+<polyline points="205.0,560.0 330.0,560.0" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="220.0" y="552.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1a7f37">/BAT_NTC</text>
+<rect x="330.0" y="535.0" width="100.0" height="50.0" rx="6" fill="#f6fff4" fill-opacity="1.0" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="380.0" y="557.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1a7f37">JP5</text>
+<text x="380.0" y="572.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1a7f37">zworka 3-pad</text>
+<text x="336.0" y="553.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#b54708">3</text>
+<text x="424.0" y="553.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#b54708">2</text>
+<text x="386.0" y="598.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#b54708">1</text>
+<polyline points="380.0,585.0 380.0,640.0" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="388.0" y="612.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1a7f37">/NTC_INT</text>
+<rect x="366.0" y="640.0" width="28.0" height="42.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="360.0" y="659.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="end" font-weight="bold" fill="#5a4300">RT3</text>
+<text x="360.0" y="675.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.0" text-anchor="end" font-weight="normal" fill="#5a4300">10 kΩ NTC</text>
+<text x="398.0" y="652.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b54708">1</text>
+<text x="398.0" y="679.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b54708">2</text>
+<polyline points="380.0,682.0 380.0,688.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="380.0,688.0 380.0,698.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="369.0,698.0 391.0,698.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="373.0,702.0 387.0,702.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="377.0,706.0 383.0,706.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<text x="462.0" y="538.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1a7f37" font-style="italic">JP5 domyślnie 1–2: RT3 na płytce;</text>
+<text x="462.0" y="551.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1a7f37" font-style="italic">2–3: NTC pakietu</text>
+<polyline points="430.0,560.0 450.0,560.0 450.0,760.0 1100.0,760.0 1100.0,560.0 1180.0,560.0" fill="none" stroke="#1f4fd1" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="480.0" y="752.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1f4fd1">/TS</text>
+<text x="250.0" y="750.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1a7f37" font-style="italic">RT3 przy J2 —</text>
+<text x="250.0" y="763.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1a7f37" font-style="italic">mierzy ogniwo</text>
+<rect x="1180.0" y="200.0" width="140.0" height="400.0" rx="8" fill="#eef4ff" fill-opacity="1.0" stroke="#1f4fd1" stroke-width="2"/>
+<text x="1250.0" y="400.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1f4fd1">U3</text>
+<text x="1250.0" y="418.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#1f4fd1">SGM41511</text>
+<text x="1186.0" y="222.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">BAT 13</text>
+<text x="1186.0" y="246.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">BAT 14</text>
+<text x="1186.0" y="556.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">TS 11</text>
+<polyline points="1160.0,230.0 1160.0,218.0 1180.0,218.0" fill="none" stroke="#b42318" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1160.0,230.0 1160.0,242.0 1180.0,242.0" fill="none" stroke="#b42318" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="1060.0" cy="230.0" r="4.5" fill="#b42318"/>
+<polyline points="1060.0,230.0 1060.0,248.0" fill="none" stroke="#b42318" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1046.0" y="248.0" width="28.0" height="44.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="1080.0" y="268.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#5a4300">C3</text>
+<text x="1080.0" y="284.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#5a4300">10 µF</text>
+<text x="1042.0" y="260.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">2</text>
+<text x="1042.0" y="289.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">1</text>
+<polyline points="1060.0,292.0 1060.0,298.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1060.0,298.0 1060.0,308.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1049.0,308.0 1071.0,308.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1053.0,312.0 1067.0,312.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1057.0,316.0 1063.0,316.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<text x="1030.0" y="350.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">C3 po stronie ładowarki,</text>
+<text x="1030.0" y="364.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">przy pinach BAT</text>
+<circle cx="1140.0" cy="560.0" r="4.5" fill="#1f4fd1"/>
+<polyline points="1140.0,560.0 1140.0,575.0" fill="none" stroke="#1f4fd1" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1126.0" y="575.0" width="28.0" height="40.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<polygon points="1132,605 1148,605 1140,593" fill="#7a5c00"/>
+<text x="1122.0" y="590.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#b54708">K</text>
+<text x="1122.0" y="612.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#b54708">A</text>
+<text x="1140.0" y="664.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#5a4300">D8 BAT54WS</text>
+<polyline points="1140.0,615.0 1140.0,621.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1140.0,621.0 1140.0,631.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1129.0,631.0 1151.0,631.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1133.0,635.0 1147.0,635.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1137.0,639.0 1143.0,639.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<text x="1030.0" y="700.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">RT1 (z REGN) i RT2 (do GND) też</text>
+<text x="1030.0" y="714.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1f4fd1" font-style="italic">na /TS przy U3 — rysunek REGN/STAT</text>
+<circle cx="1120.0" cy="230.0" r="4.5" fill="#b42318"/>
+<polyline points="1120.0,230.0 1120.0,180.0 1400.0,180.0" fill="none" stroke="#b42318" stroke-width="2" stroke-linejoin="round"/>
+<text x="1365.0" y="210.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#b42318" font-style="italic">odczep do ADC (wąsko)</text>
+<rect x="1400.0" y="166.0" width="80.0" height="28.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="1440.0" y="185.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#5a4300">R7  442 kΩ</text>
+<text x="1398.0" y="162.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">2</text>
+<text x="1482.0" y="162.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b54708">1</text>
+<polyline points="1480.0,180.0 1700.0,180.0" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1490.0" y="172.0" font-family="Noto Sans Mono, DejaVu Sans Mono, monospace" font-size="13" text-anchor="start" font-weight="bold" fill="#1a7f37">/VBAT_ADC</text>
+<circle cx="1580.0" cy="180.0" r="4.5" fill="#1a7f37"/>
+<polyline points="1580.0,180.0 1580.0,192.0" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1566.0" y="192.0" width="28.0" height="42.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="1600.0" y="211.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#5a4300">R8</text>
+<text x="1600.0" y="227.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.0" text-anchor="start" font-weight="normal" fill="#5a4300">160 kΩ</text>
+<text x="1562.0" y="204.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">2</text>
+<text x="1562.0" y="231.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">1</text>
+<polyline points="1580.0,234.0 1580.0,240.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1580.0,240.0 1580.0,250.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1569.0,250.0 1591.0,250.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1573.0,254.0 1587.0,254.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1577.0,258.0 1583.0,258.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1650.0" cy="180.0" r="4.5" fill="#1a7f37"/>
+<polyline points="1650.0,180.0 1650.0,192.0" fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="1636.0" y="192.0" width="28.0" height="42.0" rx="4" fill="#fffbe6" fill-opacity="1.0" stroke="#7a5c00" stroke-width="1.6"/>
+<text x="1670.0" y="211.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#5a4300">C13</text>
+<text x="1670.0" y="227.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.0" text-anchor="start" font-weight="normal" fill="#5a4300">100 nF</text>
+<text x="1632.0" y="204.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">2</text>
+<text x="1632.0" y="231.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">1</text>
+<polyline points="1650.0,234.0 1650.0,240.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1650.0,240.0 1650.0,250.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1639.0,250.0 1661.0,250.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1643.0,254.0 1657.0,254.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1647.0,258.0 1653.0,258.0" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1700.0" y="150.0" width="150.0" height="70.0" rx="8" fill="#f1f8f2" fill-opacity="1.0" stroke="#1a7f37" stroke-width="2"/>
+<text x="1775.0" y="172.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1a7f37">U1</text>
+<text x="1706.0" y="184.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#1a7f37">23 VBAT_ADC</text>
+<text x="1706.0" y="198.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#1a7f37">ADC0_3</text>
+<text x="1370.0" y="318.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1a7f37" font-style="italic">długo idzie tylko niskoimpedancyjny BAT_CELL; R7/R8/C13 ≤ 3 mm od pinu 23</text>
+<rect x="1355.0" y="355.0" width="515.0" height="425.0" rx="10" fill="#fff" fill-opacity="1.0" stroke="#bbb" stroke-width="1.2"/>
+<text x="1371.0" y="381.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#222">Jak działa (002 §1.3)</text>
+<text x="1371.0" y="409.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#222">Dobra polaryzacja, praca z ogniwa</text>
+<text x="1383.0" y="424.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1f4fd1">Q7 zamknięty, Q6 otwarte → przewodzi w obie strony</text>
+<text x="1371.0" y="445.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#222">Dobra, pakiet rozładowany / PCM otwarty, ładowarka</text>
+<text x="1383.0" y="460.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1f4fd1">bramki Q6 z BAT przez R68 → ładowanie wstępne działa</text>
+<text x="1371.0" y="481.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#222">Odwrotnie, bez ładowarki</text>
+<text x="1383.0" y="496.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1f4fd1">BAT_N = plus → Q7 otwarty, Q6 zamknięte → brak napięcia ujemnego</text>
+<text x="1371.0" y="517.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="bold" fill="#222">Odwrotnie, ładowarka wpięta</text>
+<text x="1383.0" y="532.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#1f4fd1">Q7 otwarty, Q6 zamknięte → blokada; Q6B V_DS ≤ ~8 V</text>
+<text x="1371.0" y="565.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">Spadek na Q6 (para): ~17 mV przy 0,4 A, ≤ ~83 mV przy 1,3 A.</text>
+<text x="1371.0" y="584.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">Pinout FS8205A: 1 S1 · 2 D · 3 S2 · 4 G2 · 5 D · 6 G1 (wspólny dren).</text>
+<text x="1371.0" y="603.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">Bramki Q6 nie biorą prądu — R68 1 MΩ nie obciąża ogniwa.</text>
+<text x="1371.0" y="622.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">Q7 potrzebny tylko z ładowarką: V_GS(Q7) ≈ BAT + V_ogniwa ≥ ~6 V.</text>
+<text x="1371.0" y="641.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">Odwrócony / przesunięty wtyk na J12 może dać plus ogniwa</text>
+<text x="1371.0" y="660.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">  albo napięcie ujemne na BAT_NTC — D8 klampuje TS do GND.</text>
+<text x="1371.0" y="679.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">Bring-up: pakiet odwrotnie przez zasilacz 100 mA, z ładowarką</text>
+<text x="1371.0" y="698.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#333">  i bez; zmierzyć /BAT_N, BAT, TS.</text>
+<rect x="30.0" y="796.0" width="1840.0" height="34.0" rx="6" fill="#fff" fill-opacity="1.0" stroke="#ccc" stroke-width="1"/>
+<polyline points="46.0,813.0 74.0,813.0" fill="none" stroke="#b42318" stroke-width="3" stroke-linejoin="round"/>
+<text x="80.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">/BAT_CELL</text>
+<polyline points="196.0,813.0 224.0,813.0" fill="none" stroke="#7a3fb0" stroke-width="3" stroke-linejoin="round"/>
+<text x="230.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">/BAT_N</text>
+<polyline points="346.0,813.0 374.0,813.0" fill="none" stroke="#b54708" stroke-width="3" stroke-linejoin="round"/>
+<text x="380.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">/BATP_G</text>
+<polyline points="496.0,813.0 524.0,813.0" fill="none" stroke="#0e7490" stroke-width="3" stroke-linejoin="round"/>
+<text x="530.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">/BATP_DET</text>
+<polyline points="646.0,813.0 674.0,813.0" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linejoin="round"/>
+<text x="680.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">/BAT_NTC, /NTC_INT</text>
+<polyline points="846.0,813.0 874.0,813.0" fill="none" stroke="#1f4fd1" stroke-width="3" stroke-linejoin="round"/>
+<text x="880.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">/TS</text>
+<polyline points="996.0,813.0 1024.0,813.0" fill="none" stroke="#444" stroke-width="3" stroke-linejoin="round"/>
+<text x="1030.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">GND</text>
+<circle cx="1154.0" cy="813.0" r="11" fill="#c4320a"/>
+<text x="1154.0" y="817.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">1</text>
+<text x="1170.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">kolejność od złącza</text>
+<text x="1336.0" y="818.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#555">Wartości i LCSC: schemat. Odległości: pad–pad.</text>
+<text x="30.0" y="868.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="bold" fill="#222">Rozmieszczenie (pcbnew, 2026-11-26) — F.Cu, współrzędne KiCad w mm</text>
+<path d="M835.0,912.7 L104.0,912.7 Q88.0,912.7 88.0,928.7 L88.0,1211.7 Q88.0,1227.7 104.0,1227.7 L835.0,1227.7" fill="#e9f0e4" stroke="#556b2f" stroke-width="2.5"/>
+<line x1="835.0" y1="912.7" x2="835.0" y2="1227.7" stroke="#556b2f" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="70.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">20</text>
+<text x="160.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">30</text>
+<text x="250.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">40</text>
+<text x="340.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">50</text>
+<text x="430.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">60</text>
+<text x="520.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">70</text>
+<text x="610.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">80</text>
+<text x="700.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">90</text>
+<text x="790.0" y="906.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#777">100</text>
+<text x="30.0" y="923.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 25</text>
+<text x="30.0" y="968.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 30</text>
+<text x="30.0" y="1013.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 35</text>
+<text x="30.0" y="1058.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 40</text>
+<text x="30.0" y="1103.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 45</text>
+<text x="30.0" y="1148.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 50</text>
+<text x="30.0" y="1193.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 55</text>
+<text x="30.0" y="1238.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 60</text>
+<text x="30.0" y="1283.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#777">y 65</text>
+<defs><clipPath id="ov"><rect x="70.0" y="901.0" width="774.0" height="387.0"/></clipPath></defs><g clip-path="url(#ov)">
+<circle cx="404.2" cy="991.0" r="180.0" fill="none" fill-opacity="0.0" stroke="#b54708" stroke-width="1.3" stroke-dasharray="8 5"/>
+<text x="220.2" y="995.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">20 mm od U9 —</text>
+<text x="220.2" y="1009.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#b54708">RT3 poza kołem</text>
+<rect x="309.3" y="1061.3" width="41.2" height="41.2" rx="2" fill="#666" fill-opacity="0.25" stroke="#666" stroke-width="1.4"/>
+<text x="329.9" y="1057.3" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#666">U3</text>
+<rect x="386.9" y="982.0" width="21.8" height="18.0" rx="2" fill="#888" fill-opacity="0.25" stroke="#888" stroke-width="1.4"/>
+<text x="397.8" y="978.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#888">U9</text>
+<rect x="429.3" y="986.7" width="9.0" height="28.4" rx="2" fill="#888" fill-opacity="0.25" stroke="#888" stroke-width="1.4"/>
+<text x="441.3" y="1004.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#888">L6</text>
+<rect x="594.6" y="996.6" width="147.2" height="147.1" rx="2" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="668.2" y="992.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="middle" font-weight="bold" fill="#1a7f37">U1</text>
+<rect x="437.2" y="1107.5" width="60.8" height="87.3" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="400.8" y="1123.8" width="9.0" height="54.7" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="386.5" y="1198.5" width="29.5" height="26.1" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="405.4" y="1245.2" width="25.9" height="26.1" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="384.9" y="1087.3" width="18.2" height="9.0" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="361.5" y="1213.3" width="18.2" height="9.0" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="353.0" y="1090.0" width="26.1" height="9.0" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="336.4" y="1155.7" width="32.4" height="9.0" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="343.5" y="1203.4" width="18.2" height="9.0" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="332.6" y="1107.5" width="9.0" height="27.9" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<rect x="772.8" y="1042.3" width="18.2" height="9.0" rx="2" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="794.0" y="1050.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1a7f37">R7</text>
+<rect x="771.0" y="1033.3" width="18.2" height="9.0" rx="2" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="792.2" y="1041.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1a7f37">R8</text>
+<rect x="747.9" y="1021.6" width="17.6" height="9.0" rx="2" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="744.9" y="1030.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="end" font-weight="bold" fill="#1a7f37">C13</text>
+<rect x="286.0" y="1054.0" width="234.0" height="234.0" rx="2" fill="none" fill-opacity="1.0" stroke="#333" stroke-width="1.2" stroke-dasharray="4 3"/>
+</g>
+<text x="524.0" y="1288.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#333">powiększenie niżej</text>
+<text x="30.0" y="1328.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#222">Powiększenie: ogniwo i ochrona (x 44–70, y 40–66 mm)</text>
+<rect x="110.0" y="1350.0" width="494.0" height="494.0" rx="4" fill="#f4f4f4" fill-opacity="1.0" stroke="#556b2f" stroke-width="1.5"/>
+<rect x="110.0" y="1350.0" width="494.0" height="366.7" rx="0" fill="#e9f0e4" fill-opacity="1.0" stroke="none" stroke-width="0"/>
+<polyline points="110.0,1716.7 604.0,1716.7" fill="none" stroke="#556b2f" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="598.0" y="1732.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#c4320a" font-style="italic">poza płytką (y &gt; 59,3)</text>
+<text x="110.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">44</text>
+<text x="148.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">46</text>
+<text x="186.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">48</text>
+<text x="224.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">50</text>
+<text x="262.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">52</text>
+<text x="300.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">54</text>
+<text x="338.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">56</text>
+<text x="376.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">58</text>
+<text x="414.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">60</text>
+<text x="452.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">62</text>
+<text x="490.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">64</text>
+<text x="528.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">66</text>
+<text x="566.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">68</text>
+<text x="604.0" y="1346.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">70</text>
+<text x="104.0" y="1354.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">40</text>
+<text x="104.0" y="1392.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">42</text>
+<text x="104.0" y="1430.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">44</text>
+<text x="104.0" y="1468.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">46</text>
+<text x="104.0" y="1506.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">48</text>
+<text x="104.0" y="1544.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">50</text>
+<text x="104.0" y="1582.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">52</text>
+<text x="104.0" y="1620.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">54</text>
+<text x="104.0" y="1658.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">56</text>
+<text x="104.0" y="1696.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">58</text>
+<text x="104.0" y="1734.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">60</text>
+<text x="104.0" y="1772.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">62</text>
+<text x="104.0" y="1810.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">64</text>
+<text x="104.0" y="1848.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#777">66</text>
+<defs><clipPath id="inset"><rect x="110.0" y="1350.0" width="494.0" height="494.0"/></clipPath></defs><g clip-path="url(#inset)">
+<rect x="429.2" y="1463.0" width="128.3" height="184.3" rx="2" fill="#1f4fd1" fill-opacity="0.25" stroke="#1f4fd1" stroke-width="1.4"/>
+<text x="560.5" y="1559.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1f4fd1">J2</text>
+<circle cx="438.7" cy="1593.2" r="2.2" fill="#1f4fd1"/>
+<text x="443.7" y="1590.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">1</text>
+<circle cx="438.7" cy="1555.2" r="2.2" fill="#1f4fd1"/>
+<text x="443.7" y="1552.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">2</text>
+<circle cx="438.7" cy="1517.2" r="2.2" fill="#1f4fd1"/>
+<text x="443.7" y="1514.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">3</text>
+<circle cx="548.0" cy="1637.8" r="2.2" fill="#1f4fd1"/>
+<circle cx="548.0" cy="1472.5" r="2.2" fill="#1f4fd1"/>
+<rect x="352.2" y="1497.4" width="19.0" height="115.5" rx="2" fill="#1f4fd1" fill-opacity="0.25" stroke="#1f4fd1" stroke-width="1.4"/>
+<text x="374.2" y="1559.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1f4fd1">J12</text>
+<circle cx="361.8" cy="1603.5" r="2.2" fill="#1f4fd1"/>
+<text x="366.8" y="1600.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">1</text>
+<circle cx="361.8" cy="1555.2" r="2.2" fill="#1f4fd1"/>
+<text x="366.8" y="1552.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">2</text>
+<circle cx="361.8" cy="1506.9" r="2.2" fill="#1f4fd1"/>
+<text x="366.8" y="1503.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1f4fd1">3</text>
+<rect x="322.1" y="1654.9" width="62.2" height="55.1" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<text x="319.1" y="1686.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#c4320a">Q6</text>
+<circle cx="331.6" cy="1664.4" r="2.2" fill="#c4320a"/>
+<text x="336.6" y="1661.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">1</text>
+<circle cx="331.6" cy="1682.5" r="2.2" fill="#c4320a"/>
+<text x="336.6" y="1679.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">2</text>
+<circle cx="331.6" cy="1700.6" r="2.2" fill="#c4320a"/>
+<text x="336.6" y="1697.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">3</text>
+<circle cx="374.8" cy="1700.6" r="2.2" fill="#c4320a"/>
+<text x="379.8" y="1697.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">4</text>
+<circle cx="374.8" cy="1682.5" r="2.2" fill="#c4320a"/>
+<text x="379.8" y="1679.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">5</text>
+<circle cx="374.8" cy="1664.4" r="2.2" fill="#c4320a"/>
+<text x="379.8" y="1661.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">6</text>
+<rect x="362.0" y="1753.8" width="54.6" height="55.1" rx="2" fill="#c4320a" fill-opacity="0.25" stroke="#c4320a" stroke-width="1.4"/>
+<text x="419.6" y="1785.3" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#c4320a">Q7</text>
+<circle cx="371.5" cy="1763.2" r="2.2" fill="#c4320a"/>
+<text x="376.5" y="1760.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">1</text>
+<circle cx="371.5" cy="1799.3" r="2.2" fill="#c4320a"/>
+<text x="376.5" y="1796.3" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">2</text>
+<circle cx="407.1" cy="1781.3" r="2.2" fill="#c4320a"/>
+<text x="412.1" y="1778.3" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#c4320a">3</text>
+<rect x="318.8" y="1420.3" width="38.4" height="19.0" rx="2" fill="#b54708" fill-opacity="0.25" stroke="#b54708" stroke-width="1.4"/>
+<text x="338.0" y="1416.3" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#b54708">R68</text>
+<circle cx="328.3" cy="1429.8" r="2.2" fill="#b54708"/>
+<circle cx="347.7" cy="1429.8" r="2.2" fill="#b54708"/>
+<rect x="269.4" y="1686.3" width="38.4" height="19.0" rx="2" fill="#0e7490" fill-opacity="0.25" stroke="#0e7490" stroke-width="1.4"/>
+<text x="266.4" y="1699.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#0e7490">R69</text>
+<circle cx="278.9" cy="1695.8" r="2.2" fill="#0e7490"/>
+<circle cx="298.3" cy="1695.8" r="2.2" fill="#0e7490"/>
+<rect x="251.5" y="1426.0" width="55.1" height="19.0" rx="2" fill="#b42318" fill-opacity="0.25" stroke="#b42318" stroke-width="1.4"/>
+<text x="279.1" y="1422.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#b42318">C3</text>
+<circle cx="297.2" cy="1435.5" r="2.2" fill="#b42318"/>
+<circle cx="261.0" cy="1435.5" r="2.2" fill="#b42318"/>
+<rect x="216.4" y="1564.7" width="68.4" height="19.0" rx="2" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="250.6" y="1560.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1a7f37">JP5</text>
+<circle cx="275.3" cy="1574.2" r="2.2" fill="#1a7f37"/>
+<text x="280.3" y="1571.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1a7f37">1</text>
+<circle cx="250.6" cy="1574.2" r="2.2" fill="#1a7f37"/>
+<text x="255.6" y="1571.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1a7f37">2</text>
+<circle cx="225.9" cy="1574.2" r="2.2" fill="#1a7f37"/>
+<text x="230.9" y="1571.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="9.5" text-anchor="start" font-weight="bold" fill="#1a7f37">3</text>
+<rect x="231.4" y="1665.4" width="38.4" height="19.0" rx="2" fill="#1a7f37" fill-opacity="0.25" stroke="#1a7f37" stroke-width="1.4"/>
+<text x="228.4" y="1678.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1a7f37">RT3</text>
+<circle cx="260.3" cy="1674.9" r="2.2" fill="#1a7f37"/>
+<circle cx="240.9" cy="1674.9" r="2.2" fill="#1a7f37"/>
+<rect x="208.3" y="1463.0" width="19.0" height="58.9" rx="2" fill="#1f4fd1" fill-opacity="0.25" stroke="#1f4fd1" stroke-width="1.4"/>
+<text x="230.3" y="1496.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1f4fd1">D8</text>
+<circle cx="217.8" cy="1472.5" r="2.2" fill="#1f4fd1"/>
+<circle cx="217.8" cy="1512.4" r="2.2" fill="#1f4fd1"/>
+<rect x="159.2" y="1365.4" width="86.9" height="86.9" rx="2" fill="#666" fill-opacity="0.25" stroke="#666" stroke-width="1.4"/>
+<text x="156.2" y="1412.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#666">U3</text>
+<circle cx="190.3" cy="1396.5" r="2.2" fill="#666"/>
+<circle cx="190.3" cy="1421.2" r="2.2" fill="#666"/>
+<circle cx="215.0" cy="1396.5" r="2.2" fill="#666"/>
+<circle cx="215.0" cy="1421.2" r="2.2" fill="#666"/>
+<circle cx="168.7" cy="1385.2" r="2.2" fill="#666"/>
+<circle cx="168.7" cy="1394.7" r="2.2" fill="#666"/>
+<circle cx="168.7" cy="1404.2" r="2.2" fill="#666"/>
+<circle cx="168.7" cy="1413.7" r="2.2" fill="#666"/>
+<circle cx="168.7" cy="1423.2" r="2.2" fill="#666"/>
+<circle cx="168.7" cy="1432.7" r="2.2" fill="#666"/>
+<circle cx="178.9" cy="1442.9" r="2.2" fill="#666"/>
+<circle cx="188.4" cy="1442.9" r="2.2" fill="#666"/>
+<circle cx="197.9" cy="1442.9" r="2.2" fill="#666"/>
+<circle cx="207.4" cy="1442.9" r="2.2" fill="#666"/>
+<circle cx="216.9" cy="1442.9" r="2.2" fill="#666"/>
+<circle cx="226.4" cy="1442.9" r="2.2" fill="#666"/>
+<circle cx="236.6" cy="1432.7" r="2.2" fill="#666"/>
+<circle cx="236.6" cy="1423.2" r="2.2" fill="#666"/>
+<circle cx="236.6" cy="1413.7" r="2.2" fill="#666"/>
+<circle cx="236.6" cy="1404.2" r="2.2" fill="#666"/>
+<circle cx="236.6" cy="1394.7" r="2.2" fill="#666"/>
+<circle cx="236.6" cy="1385.2" r="2.2" fill="#666"/>
+<circle cx="226.4" cy="1374.9" r="2.2" fill="#666"/>
+<circle cx="216.9" cy="1374.9" r="2.2" fill="#666"/>
+<circle cx="207.4" cy="1374.9" r="2.2" fill="#666"/>
+<circle cx="197.9" cy="1374.9" r="2.2" fill="#666"/>
+<circle cx="188.4" cy="1374.9" r="2.2" fill="#666"/>
+<circle cx="178.9" cy="1374.9" r="2.2" fill="#666"/>
+<circle cx="183.6" cy="1389.9" r="2.2" fill="#666"/>
+<circle cx="183.6" cy="1408.9" r="2.2" fill="#666"/>
+<circle cx="183.6" cy="1427.9" r="2.2" fill="#666"/>
+<circle cx="202.6" cy="1389.9" r="2.2" fill="#666"/>
+<circle cx="202.6" cy="1408.9" r="2.2" fill="#666"/>
+<circle cx="202.6" cy="1408.9" r="2.2" fill="#666"/>
+<circle cx="202.6" cy="1408.9" r="2.2" fill="#666"/>
+<circle cx="202.6" cy="1427.9" r="2.2" fill="#666"/>
+<circle cx="221.6" cy="1389.9" r="2.2" fill="#666"/>
+<circle cx="221.6" cy="1408.9" r="2.2" fill="#666"/>
+<circle cx="221.6" cy="1427.9" r="2.2" fill="#666"/>
+<rect x="323.0" y="1198.0" width="46.1" height="38.0" rx="2" fill="#888" fill-opacity="0.25" stroke="#888" stroke-width="1.4"/>
+<text x="346.1" y="1194.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#888">U9</text>
+<circle cx="332.5" cy="1207.5" r="2.2" fill="#888"/>
+<circle cx="332.5" cy="1217.0" r="2.2" fill="#888"/>
+<circle cx="332.5" cy="1226.5" r="2.2" fill="#888"/>
+<circle cx="359.6" cy="1226.5" r="2.2" fill="#888"/>
+<circle cx="359.6" cy="1217.0" r="2.2" fill="#888"/>
+<circle cx="359.6" cy="1207.5" r="2.2" fill="#888"/>
+<rect x="412.6" y="1208.0" width="19.0" height="59.9" rx="2" fill="#888" fill-opacity="0.25" stroke="#888" stroke-width="1.4"/>
+<text x="434.6" y="1241.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#888">L6</text>
+<circle cx="422.1" cy="1217.5" r="2.2" fill="#888"/>
+<circle cx="422.1" cy="1258.3" r="2.2" fill="#888"/>
+</g>
+<rect x="900.0" y="890.0" width="970.0" height="560.0" rx="10" fill="#fff" fill-opacity="1.0" stroke="#bbb" stroke-width="1.2"/>
+<text x="920.0" y="920.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#222">Sprawdzenie odległości (pad–pad) na obecnym PCB</text>
+<text x="920.0" y="946.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#555">para padów</text>
+<text x="1200.0" y="946.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#555">jest</text>
+<text x="1280.0" y="946.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#555">reguła</text>
+<text x="1350.0" y="946.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#555">po co</text>
+<text x="920.0" y="976.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Q6.1 (S1) ↔ J2.2 (BAT_N)</text>
+<text x="1200.0" y="976.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">8,1 mm</text>
+<text x="1280.0" y="976.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 10 mm</text>
+<text x="1310.0" y="976.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="976.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">Q6 ≤ 10 mm od J2</text>
+<text x="920.0" y="1006.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Q6.1 (S1) ↔ J12.2 (BAT_N)</text>
+<text x="1200.0" y="1006.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">6,0 mm</text>
+<text x="1280.0" y="1006.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 10 mm</text>
+<text x="1310.0" y="1006.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="1006.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">Q6 ≤ 10 mm od J12</text>
+<text x="920.0" y="1036.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">R68.2 ↔ Q6.6/4 (BATP_G)</text>
+<text x="1200.0" y="1036.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#c4320a">12,4 mm</text>
+<text x="1280.0" y="1036.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 3 mm</text>
+<text x="1310.0" y="1036.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#c4320a">✗</text>
+<text x="1350.0" y="1036.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c4320a">węzeł 1 MΩ krótki</text>
+<text x="920.0" y="1066.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Q7.3 (D) ↔ Q6.6/4 (BATP_G)</text>
+<text x="1200.0" y="1066.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#c4320a">4,6 mm</text>
+<text x="1280.0" y="1066.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 3 mm</text>
+<text x="1310.0" y="1066.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#c4320a">✗</text>
+<text x="1350.0" y="1066.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c4320a">detektor obok bramek</text>
+<text x="920.0" y="1096.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">R69.2 ↔ Q7.1 (BATP_DET)</text>
+<text x="1200.0" y="1096.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#c4320a">5,2 mm</text>
+<text x="1280.0" y="1096.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 3 mm</text>
+<text x="1310.0" y="1096.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#c4320a">✗</text>
+<text x="1350.0" y="1096.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c4320a">R przy bramce (ESD)</text>
+<text x="920.0" y="1126.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">R69.1 ↔ Q6.1 (BAT_N)</text>
+<text x="1200.0" y="1126.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">3,2 mm</text>
+<text x="1280.0" y="1126.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 5 mm</text>
+<text x="1310.0" y="1126.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="1126.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">odczep BAT_N przy Q6</text>
+<text x="920.0" y="1156.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">C3.2 ↔ U3.13/14 (BAT)</text>
+<text x="1200.0" y="1156.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">1,3 mm</text>
+<text x="1280.0" y="1156.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 3 mm</text>
+<text x="1310.0" y="1156.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="1156.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">C po stronie ładowarki</text>
+<text x="920.0" y="1186.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">RT3 ↔ J2</text>
+<text x="1200.0" y="1186.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#c4320a">10,3 mm</text>
+<text x="1280.0" y="1186.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 10 mm</text>
+<text x="1310.0" y="1186.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#c4320a">✗</text>
+<text x="1350.0" y="1186.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c4320a">RT3 przy ogniwie</text>
+<text x="920.0" y="1216.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">RT3 ↔ U9 (boost)</text>
+<text x="1200.0" y="1216.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">23,9 mm</text>
+<text x="1280.0" y="1216.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≥ 20 mm</text>
+<text x="1310.0" y="1216.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="1216.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">termika: nie mierzyć boosta</text>
+<text x="920.0" y="1246.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">D8.K ↔ U3.11 (TS)</text>
+<text x="1200.0" y="1246.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">1,6 mm</text>
+<text x="1280.0" y="1246.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 2 mm</text>
+<text x="1310.0" y="1246.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="1246.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">klampa TS przy pinie</text>
+<text x="920.0" y="1276.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">R7.1 ↔ U1.23 (VBAT_ADC)</text>
+<text x="1200.0" y="1276.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#c4320a">5,1 mm</text>
+<text x="1280.0" y="1276.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 3 mm</text>
+<text x="1310.0" y="1276.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#c4320a">✗</text>
+<text x="1350.0" y="1276.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c4320a">dzielnik przy ADC</text>
+<text x="920.0" y="1306.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">C13.2 ↔ U1.23</text>
+<text x="1200.0" y="1306.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1a7f37">1,7 mm</text>
+<text x="1280.0" y="1306.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#555">≤ 3 mm</text>
+<text x="1310.0" y="1306.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1a7f37">✓</text>
+<text x="1350.0" y="1306.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">C filtru przy pinie</text>
+<text x="920.0" y="1336.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Pady w obrysie płytki (y ≤ 59,3)</text>
+<text x="1310.0" y="1336.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#c4320a">✗</text>
+<text x="1350.0" y="1336.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c4320a">poza płytką: Q7</text>
+<text x="920.0" y="1370.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#333">Poza tabelą: Q6.3 (S2) do pola GND 3–4 przelotkami; pady 2/5 Q6 na polu miedzi; /BAT_CELL i /BAT_N 1,0 mm;</text>
+<text x="920.0" y="1388.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#333">pętla ogniwo → J2 → Q6 → GND → U3 krótka; dostęp do /BAT_N przy bring-upie (pad pomiarowy).</text>
+</svg>

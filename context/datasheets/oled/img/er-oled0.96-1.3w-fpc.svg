@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700">
+<rect width="1040" height="700" fill="#fbfaf6"/>
+<defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#0b4f8a"/>
+            </marker>
+            <marker id="arrd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#1c2430"/>
+            </marker>
+            </defs>
+<text x="520.00" y="32.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" >Grubość i koniec taśmy</text>
+<text x="520.00" y="54.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="middle" >Przekrój jest powiększony. Liczby są z arkusza 1.4.2, nie z tej skali.</text>
+<text x="80.00" y="94.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Stos przy obszarze czynnym</text>
+<rect x="80.00" y="110.00" width="280.00" height="36.00" fill="#efe6c8" stroke="#b7a56a" stroke-width="1.2" />
+<text x="376.00" y="132.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >folia ochronna, maks. 0,15 mm — zdjąć przed włożeniem w obudowę</text>
+<rect x="80.00" y="146.00" width="280.00" height="48.00" fill="#9aa3ad" stroke="#5c6770" stroke-width="1.2" />
+<text x="376.00" y="174.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >polaryzator 0,2 mm</text>
+<rect x="80.00" y="194.00" width="280.00" height="150.00" fill="#3a424b" stroke="#1c2430" stroke-width="1.2" />
+<text x="376.00" y="273.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >szkło 1,4 ± 0,1 mm</text>
+<text x="80.00" y="372.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" >Tabela 1.2 serii podaje zarys 26,70 × 19,26 × 1,45 mm.</text>
+<text x="80.00" y="390.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" >1,45 mm mieści się w 1,4 ± 0,1 mm z rysunku 1.4.2.</text>
+<text x="80.00" y="416.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" >Z folią ochronną moduł jest grubszy. Folię zdejmuje się na końcu.</text>
+<text x="80.00" y="470.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Koniec taśmy, strona świecąca = strona złocenia (top contact)</text>
+<rect x="80.00" y="490.00" width="520.00" height="110.00" fill="#a67c45" stroke="#8a6230" stroke-width="1.4" />
+<rect x="125.00" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="139.83" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="154.66" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="169.48" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="184.31" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="199.14" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="213.97" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="228.79" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="243.62" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="258.45" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="273.28" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="288.10" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="302.93" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="317.76" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="332.59" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="347.41" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="362.24" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="377.07" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="391.90" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="406.72" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="421.55" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="436.38" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="451.21" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="466.03" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="480.86" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="495.69" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="510.52" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="525.34" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="540.17" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<rect x="555.00" y="518.00" width="8.16" height="62.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.5" />
+<polygon points="88,592 102,578 102,592" fill="#8a3b12"/>
+<text x="116.00" y="508.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >1</text>
+<text x="586.00" y="508.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="end" >30</text>
+<line x1="80.00" y1="620.00" x2="80.00" y2="636.00" stroke="#0b4f8a" stroke-width="1" />
+<line x1="600.00" y1="620.00" x2="600.00" y2="636.00" stroke="#0b4f8a" stroke-width="1" />
+<line x1="80.00" y1="628.00" x2="600.00" y2="628.00" stroke="#0b4f8a" stroke-width="1.15" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<rect x="307.00" y="612.00" width="66.00" height="16.00" fill="#fbfaf6" stroke="none" stroke-width="0" />
+<text x="340.00" y="624.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle" >15,5 ± 0,1</text>
+<text x="640.00" y="530.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start" >raster 0,50 mm</text>
+<text x="640.00" y="552.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >rozstaw skrajnych 14,5 ± 0,05</text>
+<text x="640.00" y="574.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >szerokość palca 0,30 ± 0,03</text>
+<text x="640.00" y="596.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >grubość na stykach 0,30 ± 0,03</text>
+<text x="640.00" y="618.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >usztywnienie 4,5 ± 0,5</text>
+</svg>

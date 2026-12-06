@@ -8,6 +8,8 @@ bring it up to `rev`.
   rev: <branch>     that branch (pull --ff-only)
   rev: <tag|commit> detached checkout of that revision
 
+  optional: true    a failure only prints a warning (e.g. no access)
+
 Usage: .scripts/sync [name ...]     (no names = all repositories)
 """
 
@@ -84,6 +86,10 @@ def clone(repo, dest, rev):
     print(f"  clone {repo} -> {dest.relative_to(ROOT)}")
     dest.parent.mkdir(parents=True, exist_ok=True)
     git("clone", repo, str(dest))
+    # Anonymous HTTPS fetch, push over SSH (no HTTPS credentials needed).
+    if repo.startswith("https://github.com/"):
+        slug = repo.removeprefix("https://github.com/").removesuffix(".git")
+        git("remote", "set-url", "--push", "origin", f"git@github.com:{slug}.git", cwd=dest)
     if rev != "HEAD":
         checkout(dest, rev)
 
@@ -129,6 +135,13 @@ def sync(name, entry):
         update(dest, rev)
 
 
+def is_optional(entry):
+    value = entry.get("optional", False)
+    if isinstance(value, str):
+        return value.strip().lower() in ("true", "yes", "on", "1")
+    return bool(value)
+
+
 def main(argv):
     repos = load_config(CONFIG).get("repositories") or {}
     wanted = argv or list(repos)
@@ -140,6 +153,9 @@ def main(argv):
         try:
             sync(name, repos[name])
         except (subprocess.CalledProcessError, RuntimeError) as err:
+            if is_optional(repos[name]):
+                print(f"  warning: optional repository skipped: {err}", file=sys.stderr)
+                continue
             print(f"  error: {err}", file=sys.stderr)
             failed.append(name)
     if failed:

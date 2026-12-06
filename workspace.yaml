@@ -1,5 +1,6 @@
 # Repositories pulled into this workspace by .scripts/sync.
 # rev: HEAD = remote default branch; otherwise a branch, tag or commit.
+# optional: true = a failed clone/update is only a warning.
 repositories:
     v1a:
         path: boards/longfred-v1a
@@ -9,3 +10,12 @@ repositories:
         path: boards/longfred-v1b
         repo: git@github.com:dcc-bigfred/longfred-v1b.git  # private: SSH
         rev: HEAD
+    firmware:
+        path: firmware
+        repo: https://github.com/dcc-bigfred/longfred-software
+        rev: feat/longfred-v1b
+    knowledge:
+        path: context/additional-knowledge
+        repo: git@github.com:dcc-bigfred/knowledge-base.git  # private: SSH
+        rev: HEAD
+        optional: true

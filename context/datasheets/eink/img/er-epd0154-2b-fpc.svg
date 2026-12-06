@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700">
+<rect width="1040" height="700" fill="#fbfaf6"/>
+<defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1.2 L 9 5 L 0 8.8 Z" fill="#0b4f8a"/>
+            </marker>
+            </defs>
+<text x="520.00" y="30.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="20" font-weight="700" text-anchor="middle" >Grubość i koniec taśmy</text>
+<text x="520.00" y="52.00" fill="#5c6770" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="middle" >Przekrój jest powiększony. Liczby są z arkusza 3.1.</text>
+<text x="70.00" y="96.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Stos panelu</text>
+<rect x="70.00" y="114.00" width="300.00" height="28.00" fill="#efe6c8" stroke="#b7a56a" stroke-width="1.2" />
+<text x="386.00" y="132.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >folia maskująca — grubości karta nie podaje; 0,90 mm jest bez niej</text>
+<rect x="70.00" y="142.00" width="300.00" height="120.00" fill="#e7e4dc" stroke="#6a7380" stroke-width="1.2" />
+<text x="386.00" y="206.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >panel 0,90 ± 0,1 mm, bez folii maskującej</text>
+<text x="70.00" y="290.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >Taśma poza szkłem: folia 0,10 ± 0,03 mm.</text>
+<text x="70.00" y="310.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >Koniec z usztywnieniem PI 0,2 mm: stos 0,30 ± 0,03 mm.</text>
+<text x="70.00" y="400.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="15" font-weight="700" text-anchor="start" >Koniec taśmy, strona obrazu = strona złocenia (top contact)</text>
+<rect x="70.00" y="422.00" width="560.00" height="120.00" fill="#a67c45" stroke="#8a6230" stroke-width="1.4" />
+<rect x="110.00" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="130.43" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="150.87" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="171.30" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="191.74" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="212.17" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="232.61" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="253.04" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="273.48" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="293.91" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="314.35" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="334.78" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="355.22" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="375.65" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="396.09" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="416.52" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="436.96" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="457.39" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="477.83" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="498.26" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="518.70" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="539.13" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="559.57" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<rect x="580.00" y="456.00" width="6.54" height="68.00" fill="#e6c56b" stroke="#8a6a22" stroke-width="0.4" />
+<polygon points="80,532 96,516 96,532" fill="#8a3b12"/>
+<text x="110.00" y="444.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="start" >1</text>
+<text x="614.00" y="444.00" fill="#8a3b12" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="700" text-anchor="end" >24</text>
+<line x1="70.00" y1="566.00" x2="70.00" y2="582.00" stroke="#0b4f8a" stroke-width="1" />
+<line x1="630.00" y1="566.00" x2="630.00" y2="582.00" stroke="#0b4f8a" stroke-width="1" />
+<line x1="70.00" y1="574.00" x2="630.00" y2="574.00" stroke="#0b4f8a" stroke-width="1.15" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<rect x="313.15" y="557.00" width="73.70" height="16.00" fill="#fbfaf6" stroke="none" stroke-width="0" />
+<text x="350.00" y="569.00" fill="#0b4f8a" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="12" font-weight="600" text-anchor="middle" >12,50 ± 0,1</text>
+<text x="680.00" y="470.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="14" font-weight="700" text-anchor="start" >raster 0,50 ± 0,03 mm</text>
+<text x="680.00" y="494.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >rozstaw skrajnych 11,50 ± 0,05</text>
+<text x="680.00" y="518.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >szerokość palca 0,15 ± 0,03</text>
+<text x="680.00" y="542.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >24 piny, styk od góry</text>
+<text x="680.00" y="566.00" fill="#1c2430" font-family="DejaVu Sans, Noto Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" >grubość końca 0,30 ± 0,03</text>
+</svg>
